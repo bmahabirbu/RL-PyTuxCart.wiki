@@ -1,4 +1,4 @@
-![](https://github.com/jem2000/FDA-Scanning-App/blob/main/images/FDC_Nutrition_Tracker_Graphic.png)
+![](https://github.com/bmahabirbu/RL_Final_Project/blob/main/images/coollogo_com-167833855.gif)
 
 # Authors
 Marcel Aubry
