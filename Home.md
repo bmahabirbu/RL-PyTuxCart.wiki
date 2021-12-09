@@ -1,4 +1,4 @@
-![](https://github.com/bmahabirbu/RL_Final_Project/blob/main/images/coollogo_com-167833855.gif)
+![](https://github.com/bmahabirbu/RL_Final_Project/blob/main/Images%20%26%20Screenshots/images/coollogo_com-167833855.gif)
 
 # Authors
 Marcel Aubry
