@@ -1,0 +1,38 @@
+# Not done yet 
+
+#Submit folder
+https://github.com/jem2000/FDA-Scanning-App/blob/main/Food_scanner_and_calorie_counter/App.js
+
+The App.js does not contain any UI components in it. However, this is where we house our Firebase config data, as well as our navigation stack for moving through the app. 
+
+# Archives
+https://github.com/jem2000/FDA-Scanning-App/blob/main/Food_scanner_and_calorie_counter/components/Loading.js
+
+This folder contains some of our
+
+
+# SignUp.js/Login.js
+Sign-Up: https://github.com/jem2000/FDA-Scanning-App/blob/main/Food_scanner_and_calorie_counter/components/SignUp.js
+Login: https://github.com/jem2000/FDA-Scanning-App/blob/main/Food_scanner_and_calorie_counter/components/Login.js
+
+The main purpose of these pages is so that users can enter their login information. They do this by querying the Firebase authentication service. Sign-up uses the createUserWithEmailAndPassword function, while Login uses the signInWithEmailAndPassword function.
+
+# Main.js
+https://github.com/jem2000/FDA-Scanning-App/blob/main/Food_scanner_and_calorie_counter/components/Main.js
+
+Main mostly functions as a hub for our app. It does not perform any integral functions, but allows you to navigate to other pages using the navigation stack created in App.js
+
+# BarcodeScanner.js
+https://github.com/jem2000/FDA-Scanning-App/blob/main/Food_scanner_and_calorie_counter/components/BarcodeScanner.js
+
+BarcodeScanner.js is where much of the app's functionality is located. It imports the BarCodeScanner from expo-barcode-scanner, which is one of the most important functionalities of our app. With the scanned data, it then queries the FDC API to retrieve the nutritional data, which it then parses to extract only the title, calories, fat, and sugar. Finally, it passes these four values to the Info screen by using them as navigation parameters. 
+
+# Info.js
+https://github.com/jem2000/FDA-Scanning-App/blob/main/Food_scanner_and_calorie_counter/components/Info.js
+
+Info.js is another very important component. It houses the UI for the food details, which it retrieved from the aforementioned BarcodeScanner.js file. It performs simple multiplication on this data, multiplying it by the user-inputted servings value. Most importantly, it is able to log this data into the Firebase Realtime Database using .push() 
+
+# History.js
+https://github.com/jem2000/FDA-Scanning-App/blob/main/Food_scanner_and_calorie_counter/components/History.js
+
+History.js is responsible for three main things, retrieving, parsing and displaying the data logged to Firebase Realtime Database. Retrieval is done using the .once() function, however we had some difficulty accessing this data, due to the intricacies of asynchronous code. As a workaround for this, we parsed the entire object into nested arrays and then into a single large string which could be easily passed as a state variable to the component.render() function. Then, it was trivial to display this information for the user. 
