@@ -1,7 +1,8 @@
 # Not done yet 
 
 # Submit folder
-https://github.com/jem2000/FDA-Scanning-App/blob/main/Food_scanner_and_calorie_counter/App.js
+https://github.com/bmahabirbu/RL_Final_Project/tree/main/_Final%20Submit%20Code
+This has our final code for this project
 
 The App.js does not contain any UI components in it. However, this is where we house our Firebase config data, as well as our navigation stack for moving through the app. 
 
