@@ -4,12 +4,10 @@
 https://github.com/bmahabirbu/RL_Final_Project/tree/main/_Final%20Submit%20Code
 This has our final code for this project
 
-The App.js does not contain any UI components in it. However, this is where we house our Firebase config data, as well as our navigation stack for moving through the app. 
-
 # Archives
 https://github.com/bmahabirbu/RL_Final_Project/tree/main/Code%20docs/Archives
 
-This folder contains some of our Archives
+This folder contains some of our Archived Code, including ++
 
 
 # Images & Screenshots
@@ -20,12 +18,14 @@ Screenshots
 # Planners
 https://github.com/bmahabirbu/RL_Final_Project/tree/main/Planners
 
+This folder holds several folders of different planner.py's that we tried during testing
+
 Planners
 
 # Utils
 https://github.com/bmahabirbu/RL_Final_Project/tree/main/Utils
 
-Utils
+This folder holds a couple of different uitils.py versions during our testing
 
 # Runtime Records
 https://github.com/bmahabirbu/RL_Final_Project/tree/main/Runtime%20Records
