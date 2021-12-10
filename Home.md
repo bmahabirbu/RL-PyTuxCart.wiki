@@ -1,10 +1,10 @@
 ![](https://github.com/bmahabirbu/RL_Final_Project/blob/main/Images%20%26%20Screenshots/images/coollogo_com-167833855.gif)
 
 # Authors
-Marcel Aubry
-Daniel Kao
-Justin Lam
-Robert Ling
+Marcel Aubry <br/>
+Daniel Kao <br/>
+Justin Lam <br/>
+Robert Ling <br/>
 Brian Mahabir
 
 # Summary
